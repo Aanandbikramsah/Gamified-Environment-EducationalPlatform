@@ -1,0 +1,263 @@
+.lesson-viewer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.back-btn {
+  background: #f3f4f6;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 2rem;
+  font-weight: 600;
+  color: #374151;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.2s;
+}
+
+.back-btn:hover {
+  background: #e5e7eb;
+}
+
+.lesson-header {
+  margin-bottom: 2rem;
+}
+
+.lesson-header h1 {
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.lesson-meta {
+  color: #6b7280;
+  font-size: 1rem;
+}
+
+.lesson-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.video-player {
+  margin-bottom: 2rem;
+}
+
+.video-placeholder {
+  background: #1f2937;
+  color: white;
+  padding: 4rem;
+  border-radius: 12px;
+  text-align: center;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.play-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  color: #4ade80;
+}
+
+.video-placeholder p {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+.video-description {
+  color: #9ca3af;
+  font-size: 1rem;
+  margin-top: 1rem;
+}
+
+.notes-content {
+  line-height: 1.8;
+}
+
+.markdown-content {
+  margin-bottom: 2rem;
+}
+
+.markdown-content h1 {
+  color: #1f2937;
+  font-size: 2rem;
+  margin: 1.5rem 0 1rem 0;
+}
+
+.markdown-content h2 {
+  color: #1f2937;
+  font-size: 1.5rem;
+  margin: 1.25rem 0 0.75rem 0;
+}
+
+.markdown-content h3 {
+  color: #1f2937;
+  font-size: 1.25rem;
+  margin: 1rem 0 0.5rem 0;
+}
+
+.markdown-content p {
+  color: #374151;
+  margin: 0.75rem 0;
+}
+
+.markdown-content li {
+  color: #374151;
+  margin: 0.5rem 0;
+  margin-left: 1.5rem;
+}
+
+.markdown-content strong {
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.complete-btn {
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, #2d8659, #4ade80);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s;
+}
+
+.complete-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(45, 134, 89, 0.3);
+}
+
+.quiz-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.question-card {
+  background: #f9fafb;
+  padding: 2rem;
+  border-radius: 12px;
+  border-left: 4px solid #2d8659;
+}
+
+.question-card h3 {
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+}
+
+.options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.option-btn {
+  padding: 1rem;
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: #2d8659;
+  background: #f0fdf4;
+}
+
+.option-btn.selected {
+  border-color: #2d8659;
+  background: #f0fdf4;
+}
+
+.option-btn.correct {
+  border-color: #22c55e;
+  background: #dcfce7;
+  color: #166534;
+}
+
+.option-btn.incorrect {
+  border-color: #ef4444;
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.option-btn:disabled {
+  cursor: not-allowed;
+}
+
+.check-icon {
+  color: #22c55e;
+}
+
+.submit-quiz-btn {
+  padding: 1rem 2rem;
+  background: #2d8659;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.submit-quiz-btn:hover {
+  background: #1e5d3f;
+  transform: translateY(-2px);
+}
+
+.quiz-result {
+  background: #f0fdf4;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 2px solid #4ade80;
+  text-align: center;
+}
+
+.quiz-result h2 {
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.quiz-result p {
+  color: #374151;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.error-message {
+  text-align: center;
+  padding: 3rem;
+  color: #ef4444;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .lesson-viewer {
+    padding: 1rem;
+  }
+  
+  .video-placeholder {
+    padding: 2rem;
+    min-height: 300px;
+  }
+}
+
